@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Laussanne-300';
+  src: url('/fonts/Lausanne-300.woff2');
+}
+
+@font-face {
+  font-family: 'Laussanne-500';
+  src: url('/fonts/Lausanne-500.woff2');
+}
+
+body{
+  overflow-x: hidden;
+  background-color: rgb(29, 29, 29);
+}
